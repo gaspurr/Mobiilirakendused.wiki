@@ -1,1 +1,1 @@
-Welcome to the Mobiilirakendused wiki!
+Iga nädala ülesande kohta leiab eraldi lehe parempoolsest menüüst, kus on nõutud kirjeldused.
